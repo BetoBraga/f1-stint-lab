@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.cache/
+data/
+*.duckdb
+.coverage
+coverage.xml
+dist/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+reports/
