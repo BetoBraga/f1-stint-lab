@@ -1,5 +1,7 @@
 # stintlab
 
+[![CI](https://github.com/BetoBraga/f1-stint-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/BetoBraga/f1-stint-lab/actions/workflows/ci.yml)
+
 **Tyre degradation and lap comparison analytics for Formula 1, built on public timing data.**
 
 `stintlab` turns raw lap timing and car telemetry into the numbers a race strategist looks at
